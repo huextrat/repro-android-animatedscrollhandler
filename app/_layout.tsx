@@ -17,6 +17,10 @@ export default function RootLayout() {
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
+        <Stack.Screen
+          name="scroll-list"
+          options={{ title: 'Animated Scroll List', headerBackTitle: 'Back' }}
+        />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>
